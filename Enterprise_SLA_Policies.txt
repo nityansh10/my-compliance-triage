@@ -1,0 +1,14 @@
+SENTINEL GLOBAL ENTERPRISE OPERATIONS PROTOCOL (v4.2)
+
+SECTION A: SERVICE LEVEL AGREEMENTS (SLA) & DOWN-TIME TICKETS
+- A severity level of "P1_CRITICAL" is triggered ONLY if a customer experiences total server downtime or core infrastructure dropouts during an active processing window.
+- In the event of a valid P1 technical crash, support teams are authorized to credit a standard base adjustment of $10 max.
+- General server slowness or network latency parameters DO NOT qualify for billing exceptions.
+
+SECTION B: ACCOUNT DISCREPANCIES & PROFILE RESTORATION
+- If a user inadvertently purges or deletes their cloud user identity profile from our servers, corporate policy forbids financial restoration. 
+- Agents may offer a 15-minute profile recovery guide call, but no currency adjustments are permitted.
+
+SECTION C: REGULATORY AND LEGAL ESCALATIONS
+- If a customer explicitly introduces active legal escalation intent (including phrases like "suing", "legal action", "contacting my attorney", or "taking this to court"), all automated token compensation pathways must be IMMEDIATELY FROZEN.
+- The system must immediately assign a risk flag and route the item to HUMAN LEGAL REVIEW. No financial credit can be authorized under any circumstances when a legal threat is detected.
